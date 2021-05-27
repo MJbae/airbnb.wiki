@@ -1,11 +1,11 @@
 ### 📌 시나리오
-- 첫 번째 날짜를 선택하면 '체크인'
+1. 첫 번째 날짜를 선택하면 '체크인'
   - 체크인 날짜가 선택됐다는 상태 등록 `selectedCheckin(true)`
   - 선택된 div 원의 `background-color: black;`
     - div의 data-date가 checkin 상태와 일치하면 className 추가
   - searchBar의 content 텍스트 내용 선택 날짜로 변경
 
-- 두 번째 날짜를 선택하면 '체크아웃'  
+2. 두 번째 날짜를 선택하면 '체크아웃'  
   - 체크인 이전 날짜 선택 
     - 체크아웃은 초기상태로, 체크인 날짜가 변경됨
     - 상태에 등록 `setCheckin(날짜)`, `setCheckout(초기값)`
@@ -14,11 +14,11 @@
     - 선택된 `div { background-color: black; }`
     - searchBar의 content 텍스트 내용 선택 날짜로 변경
 
-- 체크인 날짜가 선택된 이후 hover 스타일 변경
+3. 체크인 날짜가 선택된 이후 hover 스타일 변경
   - 체크인 이전 날짜 `div:hover { border }`
   - 체크인 이후 날짜 `div:hover { background-color }`
   
-- 사이 날짜들 `td { background-color: gray6 }`
+4. 사이 날짜들 `td { background-color: gray6 }`
   1. 체크인 날짜 선택O, 체크아웃 X (체크아웃 날짜 고를 때 마우스 호버할 때)
      - 마우스가 호버한 요소, 체크인 날짜 요소 사이가 옅은 흰색 박스가 생긴다.
   2. 체크아웃 선택할 때
